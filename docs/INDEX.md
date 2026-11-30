@@ -261,3 +261,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-11-27](docs/sessions/2026-11-27_boltzmann_temperature_scan.md) | NECF-2026-331-T1 | Boltzmann Contagion Temperature Scan: Optimal κ for Rule-Fie... |
 | [2026-11-28](docs/sessions/2026-11-28_identity_stability_landscape.md) | NECF-2026-332-T2 | Identity Curvature H[L] Stability Landscape: Phase Diagram i... |
 | [2026-11-29](docs/sessions/2026-11-29_lyapunov_spectrum_qr.md) | NECF-2026-333-T3 | Lyapunov Spectrum via Continuous QR Decomposition: Dynamical... |
+| [2026-11-30](docs/sessions/2026-11-30_epistemic_contagion_rate.md) | NECF-2026-334-T4 | Epistemic Contagion Rate Constant: Two-Group Mixing Time as ... |
