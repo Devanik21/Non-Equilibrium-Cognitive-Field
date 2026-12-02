@@ -262,3 +262,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-11-28](docs/sessions/2026-11-28_identity_stability_landscape.md) | NECF-2026-332-T2 | Identity Curvature H[L] Stability Landscape: Phase Diagram i... |
 | [2026-11-29](docs/sessions/2026-11-29_lyapunov_spectrum_qr.md) | NECF-2026-333-T3 | Lyapunov Spectrum via Continuous QR Decomposition: Dynamical... |
 | [2026-11-30](docs/sessions/2026-11-30_epistemic_contagion_rate.md) | NECF-2026-334-T4 | Epistemic Contagion Rate Constant: Two-Group Mixing Time as ... |
+| [2026-12-02](docs/sessions/2026-12-02_ablation_level_comparison.md) | NECF-2026-336-T6 | Ablation Study: Level-1 (Fixed L) vs Level-2 (Global β) vs L... |
