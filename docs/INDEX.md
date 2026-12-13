@@ -273,3 +273,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-12-10](docs/sessions/2026-12-10_synchronization_onset.md) | NECF-2026-344-T0 | Synchronization Onset and Critical Coupling in the Amplitude... |
 | [2026-12-11](docs/sessions/2026-12-11_boltzmann_temperature_scan.md) | NECF-2026-345-T1 | Boltzmann Contagion Temperature Scan: Optimal κ for Rule-Fie... |
 | [2026-12-12](docs/sessions/2026-12-12_identity_stability_landscape.md) | NECF-2026-346-T2 | Identity Curvature H[L] Stability Landscape: Phase Diagram i... |
+| [2026-12-13](docs/sessions/2026-12-13_lyapunov_spectrum_qr.md) | NECF-2026-347-T3 | Lyapunov Spectrum via Continuous QR Decomposition: Dynamical... |
