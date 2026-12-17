@@ -276,3 +276,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-12-13](docs/sessions/2026-12-13_lyapunov_spectrum_qr.md) | NECF-2026-347-T3 | Lyapunov Spectrum via Continuous QR Decomposition: Dynamical... |
 | [2026-12-15](docs/sessions/2026-12-15_free_energy_topology.md) | NECF-2026-349-T5 | Free Energy Landscape Topology: Attractor Basin Counting and... |
 | [2026-12-16](docs/sessions/2026-12-16_ablation_level_comparison.md) | NECF-2026-350-T6 | Ablation Study: Level-1 (Fixed L) vs Level-2 (Global β) vs L... |
+| [2026-12-17](docs/sessions/2026-12-17_synchronization_onset.md) | NECF-2026-351-T0 | Synchronization Onset and Critical Coupling in the Amplitude... |
