@@ -281,3 +281,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-12-19](docs/sessions/2026-12-19_identity_stability_landscape.md) | NECF-2026-353-T2 | Identity Curvature H[L] Stability Landscape: Phase Diagram i... |
 | [2026-12-20](docs/sessions/2026-12-20_lyapunov_spectrum_qr.md) | NECF-2026-354-T3 | Lyapunov Spectrum via Continuous QR Decomposition: Dynamical... |
 | [2026-12-21](docs/sessions/2026-12-21_epistemic_contagion_rate.md) | NECF-2026-355-T4 | Epistemic Contagion Rate Constant: Two-Group Mixing Time as ... |
+| [2026-12-22](docs/sessions/2026-12-22_free_energy_topology.md) | NECF-2026-356-T5 | Free Energy Landscape Topology: Attractor Basin Counting and... |
