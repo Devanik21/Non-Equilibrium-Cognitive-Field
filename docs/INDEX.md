@@ -284,3 +284,4 @@ Seven analysis types rotate by day-of-year modulo 7.
 | [2026-12-22](docs/sessions/2026-12-22_free_energy_topology.md) | NECF-2026-356-T5 | Free Energy Landscape Topology: Attractor Basin Counting and... |
 | [2026-12-23](docs/sessions/2026-12-23_ablation_level_comparison.md) | NECF-2026-357-T6 | Ablation Study: Level-1 (Fixed L) vs Level-2 (Global β) vs L... |
 | [2026-12-24](docs/sessions/2026-12-24_synchronization_onset.md) | NECF-2026-358-T0 | Synchronization Onset and Critical Coupling in the Amplitude... |
+| [2026-12-25](docs/sessions/2026-12-25_boltzmann_temperature_scan.md) | NECF-2026-359-T1 | Boltzmann Contagion Temperature Scan: Optimal κ for Rule-Fie... |
